@@ -1,0 +1,35 @@
+.company-target {
+  width: 100%;
+  height: clamp(400px, 125vw, 600px);
+  background: url('../img/images/bg-company-target.jpg') no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-bottom: var(--company-target-border);
+  color: var(--company-target-color);
+  padding: 15px 0;
+}
+
+.company-target__text {
+  max-width: 666px;
+  padding-top: clamp(30px, 12vw, 66px);
+}
+.company-target__over-title {
+  font-size: 15px;
+  line-height: 107%;
+  margin-bottom: 20px;
+}
+.company-target__title {
+  font-size: clamp(26px, 4vw, 48px);
+  line-height: 112%;
+  margin-bottom: 24px;
+}
+.company-target__link {
+  display: inline-block;
+  min-height: 34px;
+  font-size: 12px;
+  line-height: 167%;
+  color: var(--company-target-color);
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--company-target-color);
+}

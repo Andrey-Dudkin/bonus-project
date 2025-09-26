@@ -1,0 +1,105 @@
+.advantage {
+  padding: clamp(50px, 6vw, 75px) 0;
+}
+
+.advantage__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.advantage__text {
+  max-width: 507px;
+}
+.advantage__title {
+  font-size: clamp(24px, 4vw, 54px);
+  line-height: 107%;
+  margin-bottom: 20px;
+}
+.advantage__description {
+  font-size: 16px;
+  line-height: 137%;
+}
+.steps__container {
+  display: flex;
+  flex-direction: column;
+  row-gap: clamp(15px, 8vw, 101px);
+}
+.step {
+  padding-top: clamp(62px, 12vw, 124px);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.step__image {
+  border-radius: 12px;
+}
+.step__text {
+  padding-top: clamp(40px, 9vw, 91px);
+  max-width: 530px;
+}
+
+.step__over-title {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+  margin-bottom: 18px;
+}
+.step__number {
+  width: clamp(44px, 6vw, 74px);
+  height: clamp(44px, 6vw, 74px);
+  border-radius: 100px;
+  background-color: var(--btn-focus);
+  font-size: clamp(26px, 4vw, 38px);
+  line-height: 63%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.step__number--violet {
+  background-color: var(--step-violet);
+}
+.step__number--orange {
+  background-color: var(--step-orange);
+}
+.step__number--green {
+  background-color: var(--step-green);
+}
+
+.step__over-title-text {
+  font-size: 19px;
+  line-height: 189%;
+}
+.step__title {
+  font-size: clamp(24px, 4vw, 35px);
+  line-height: 130%;
+  letter-spacing: 0.03em;
+  margin-bottom: 11px;
+}
+.step__link {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  width: 95px;
+  min-height: 34px;
+  border-bottom: var(--link-border);
+  font-size: 12px;
+  line-height: 250%;
+  color: var(--main-color);
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  margin-bottom: clamp(20px, 4vw, 45px);
+}
+.step__description {
+  font-size: 15px;
+  line-height: 147%;
+}
+.step__title--three{
+    max-width: 491px;
+}
+.step__description--three{
+    max-width: 485px;
+}
